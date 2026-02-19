@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hayden Place Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+    <nav>
+        <div class="title">My Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Hello! My Name Is Hayden Place</h1>
+        <p>I'm a beginning coder who's lived in Seattle for the past 6 years.</p>
+        <a class="btn" href="#projects">View My Work</a>
+    </section>
+
+    <section id="about">
+        <div class="about-wrapper">
+            <div class="about-text-box">
+                <h3>About Me</h3>
+                <p>
+                    For the past six years, I have been working at Sand Point Country Club on the greens crew for the golf course.
+                    While I have enjoyed this job, it is not something I'm passionate about nor do I see myself there long term.
+                    This is why I decided to take this coding boot camp—to learn more about something I have much more interest in
+                    and start a career I can see myself in for the long term. I also got married 2 years ago, and these have been
+                    the happiest two years of my life.
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="images/hayden-place.jpg" alt="Hayden Place">
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="grid-section">
+        <div class="projects-label">Projects</div>
+        <div class="projects-container"></div>
+    </section>
+
+
+
+    <footer id="contact">
+        <p>Email: <a href="mailto:hplace99@gmail.com">hplace99@gmail.com</a> — Thanks for your time!</p>
+    </footer>
+
+    <div id="project-modal" class="modal">
+            <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <img id="modal-image" src="" alt="">
+            <p id="modal-description"></p>
+        </div>
+    </div>
+
+
+    <script src="portfolio.js"></script>
+</main>
+</body>
+</html>
